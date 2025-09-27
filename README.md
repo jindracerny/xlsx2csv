@@ -50,6 +50,4 @@ Notes and constraints
 - Column names must match the sheet header exactly (case-sensitive).
 - Output CSV is written without an index column.
 - The CLI prints basic diagnostic info (loaded columns, shape, removed rows).
-
-License
-- Add your preferred license file to the repository if you plan to distribute it.
+- Duplicate column names in the Excel sheet are not a problem: pandas will disambiguate them by appending suffixes like `.1`, `.2`, etc. For example, if the sheet contains two columns both named `Name`, they will appear as `Name` and `Name.1` (and a third as `Name.2` and so on); you can select the specific column using that suffixed name.
